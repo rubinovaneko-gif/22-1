@@ -1,20 +1,109 @@
-body{
-  font-family: "Manrope", sans-serif;
-  font-size: 16px;
-  line-height: 1.3px;
-  font-weight: 400px;
-  background-color: white;
+body{ 
+    width: 1200px; 
+    margin: auto;
+
 }
+
 .header{
-  .conteiner{
-    max-width: 1536px;
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
     display: flex;
-    align-items: center;
+    align-items: center ;
     justify-content: space-between;
-      .header{} 
-    }
-  }
+    margin-top: 40px;
+    gap: 30px;
+}
+.ask-btn{
+    background-color: #33836E;
+    border: none;
+    border-radius:10px ;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+}
+.phone-number{
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+}
+.search{
+    width: 427px;
+    border: none;
+    font-size: 16px;
+    background-color: rgb(170, 170, 170);    
+    border-radius: 10px;
+    padding: 10px;
+   
+}
+.menu{
+    display: flex;
+    margin-top: 40px;
+    gap: 30px;
+    justify-content: space-between;
+    font-size: 16px;
+    align-items: center;
+    text-decoration: none;
+}
+menu a{
+    text-decoration: none;
+    color: black;
+}
+.menu-border{  
+    background: transparent url(/png/phone.svg) no-repeat center left;
+    background-size: auto;
+    border: 1px solid rgb(170, 170, 170);
+    border-radius: 10px;
+    padding: 15px 35px;
+    text-decoration: none;
+     color: black;
+
+}
+.menu-border2{  
+    background: url(/png/telegram.svg) no-repeat center left;
+    background-size: auto;
+    border: 1px solid rgb(170, 170, 170);
+    border-radius: 10px;
+    padding: 15px 35px;
+    text-decoration: none;
+    color: black;
+
+}
+.menu-link{
+    text-decoration: none;
+     color: black;
+}
+.reg-log{
+   text-decoration: none;
+    color: black;
+}
+.user{
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  position: relative;
+  overflow: visible;
+}
+.nav{
+   display: flex;
+    margin-top: 40px;
+    gap: 30px;
+    justify-content: space-between;
+    font-size: 16px;
+    align-items: center;
+    text-decoration: none; 
+     color: black;
+}
+.gor_line{
+ color: var(--base-black, #140a32);
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  position: relative;
+}
+.send-question{
+    background-color: #33836E;
+    border: none;
+    border-radius:10px ;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
 }
