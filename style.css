@@ -107,3 +107,69 @@ menu a{
     color: white;
     font-size: 16px;
 }
+
+.nav2{
+    display: flex;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.ruad{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    font-size: 16px;
+    align-items: center;
+    text-decoration: none;
+    margin-top: 40px;
+}
+.main2{
+    margin-top: 130px;
+    margin-bottom: 100px;
+}
+.rowno{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.g_line{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 27px;
+}
+.menu-links{
+    text-decoration: none;
+     color: #33836E;
+}
+.boksik{
+    
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 15px;
+    width: 230px;
+    height: 130px;
+    border: 1px solid rgba(47, 43, 67, 0.15);
+    border-radius: 20px;
+}
+.urhelp{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.g_li{
+    width: 150px;
+    height: 27px;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 27px;
+    color: #140A32;
+}
+.sik{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
